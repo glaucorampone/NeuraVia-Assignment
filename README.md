@@ -87,7 +87,3 @@ To run the analysis:
 - Scikit-learn
 - Matplotlib
 - Joblib
-
-## Author
-
-Developed for NeuraVia Assignment - Advanced Time Series Forecasting with Deep Learning
