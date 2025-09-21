@@ -13,10 +13,19 @@ This project implements a **Gated Recurrent Unit (GRU)** neural network for elec
 
 ## Dataset
 
-- **Source**: UCI Machine Learning Repository
+- **Source**: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/ElectricityLoadDiagrams20112014)
 - **Coverage**: Portugal electricity grid (2012-2014)
 - **Resolution**: 15-minute intervals (96 measurements/day)
 - **Approach**: Total consumption aggregation for improved signal quality
+
+### Dataset Setup
+
+**Note**: The dataset files are not included in this repository due to GitHub's file size limits.
+
+To run the analysis:
+1. Download the dataset from [UCI ML Repository](https://archive.ics.uci.edu/ml/datasets/ElectricityLoadDiagrams20112014)
+2. Extract `LD2011_2014.txt` to the project root directory
+3. The notebook will automatically load and process the data
 
 ## Model Architecture
 
@@ -40,11 +49,11 @@ This project implements a **Gated Recurrent Unit (GRU)** neural network for elec
 
 ```
 ├── electricity_data_exploration.ipynb  # Main analysis notebook
-├── LD2011_2014.txt                    # Dataset file
 ├── electricity_gru_model.keras        # Trained model
 ├── electricity_scaler.pkl             # Data scaler
 ├── electricity_metadata.pkl           # Model metadata
-└── README.md                          # This file
+├── README.md                          # This file
+└── LD2011_2014.txt                    # Dataset (download separately)
 ```
 
 ## Quick Start

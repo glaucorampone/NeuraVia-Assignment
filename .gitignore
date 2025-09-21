@@ -62,9 +62,11 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
-# Large dataset files (optional - comment out if you want to include the dataset)
-# *.txt
-# *.zip
+# Large dataset files (excluded due to GitHub size limits)
+*.txt
+*.zip
+LD2011_2014.txt
+electricityloaddiagrams20112014.zip
 
 # Model checkpoints during training
 model_checkpoints/
